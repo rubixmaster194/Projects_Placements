@@ -1,0 +1,10 @@
+LICENSE
+README.md
+setup.py
+Project_Placements.egg-info/PKG-INFO
+Project_Placements.egg-info/SOURCES.txt
+Project_Placements.egg-info/dependency_links.txt
+Project_Placements.egg-info/top_level.txt
+src/__init__.py
+src/helper.py
+src/prompt.py

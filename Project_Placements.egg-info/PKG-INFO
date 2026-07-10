@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: Project_Placements
+Version: 0.1.0
+Author: Chitraksh Sinha
+Author-email: chitraksh.sinha@gmail.com
+License-File: LICENSE
+Dynamic: author
+Dynamic: author-email
+Dynamic: license-file
